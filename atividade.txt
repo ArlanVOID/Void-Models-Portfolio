@@ -1,0 +1,1 @@
+﻿2025-06-03T11:28:00  style: ajusta a formatação do código
