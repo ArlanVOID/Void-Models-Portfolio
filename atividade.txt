@@ -2,3 +2,4 @@
 2025-06-03T11:41:00  refactor: simplifica funções auxiliares
 2025-06-05T14:52:00  test: adiciona testes unitários
 2025-06-07T19:30:00  refactor: simplifica funções auxiliares
+2025-06-09T16:37:00  chore: atualiza dependências
