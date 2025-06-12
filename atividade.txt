@@ -4,3 +4,4 @@
 2025-06-07T19:30:00  refactor: simplifica funções auxiliares
 2025-06-09T16:37:00  chore: atualiza dependências
 2025-06-09T19:47:00  fix: corrige erro de digitação na página inicial
+2025-06-12T14:07:00  test: mudança de elementos
