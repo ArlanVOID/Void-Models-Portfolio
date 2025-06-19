@@ -7,3 +7,4 @@
 2025-06-12T14:07:00  test: mudança de elementos
 2025-06-17T17:58:00  style: ajusta a formatação do código
 2025-06-19T11:35:00  feat: adiciona validação nos formulários
+2025-06-19T18:38:00  docs: atualiza o README
