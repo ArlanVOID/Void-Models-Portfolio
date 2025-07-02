@@ -14,3 +14,4 @@
 2025-06-26T18:28:00  refactor: simplifica funções auxiliares
 2025-06-30T16:31:00  feat: adiciona validação nos formulários
 2025-07-01T19:07:00  refactor: simplifica funções auxiliares
+2025-07-02T20:13:00  test: adiciona testes unitários
