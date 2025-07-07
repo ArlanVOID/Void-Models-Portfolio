@@ -18,3 +18,4 @@
 2025-07-03T11:12:00  fix: corrige erro de digitação na página inicial
 2025-07-04T13:34:00  style: ajusta a formatação do código
 2025-07-05T15:25:00  test: mudança de elementos
+2025-07-07T16:26:00  docs: atualiza o README
