@@ -25,3 +25,4 @@
 2025-07-19T09:19:00  style: ajusta a formatação do código
 2025-07-23T09:15:00  chore: atualiza dependências
 2025-07-26T13:09:00  test: mudança de elementos
+2025-08-02T15:39:00  docs: atualiza o README
