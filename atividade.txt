@@ -49,3 +49,4 @@
 2025-09-17T12:49:00  fix: corrige erro de digitação na página inicial
 2025-09-17T20:08:00  refactor: simplifica funções auxiliares
 2025-09-18T17:09:00  feat: adiciona validação nos formulários
+2025-09-18T20:01:00  docs: atualiza o README
