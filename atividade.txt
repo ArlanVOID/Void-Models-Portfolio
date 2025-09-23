@@ -51,3 +51,4 @@
 2025-09-18T17:09:00  feat: adiciona validação nos formulários
 2025-09-18T20:01:00  docs: atualiza o README
 2025-09-19T13:37:00  refactor: simplifica funções auxiliares
+2025-09-23T09:02:00  style: ajusta a formatação do código
