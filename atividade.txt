@@ -65,3 +65,4 @@
 2025-10-23T11:40:00  fix: corrige erro de digitação na página inicial
 2025-10-23T14:42:00  chore: atualiza dependências
 2025-10-24T18:03:00  docs: atualiza o README
+2025-10-25T13:21:00  style: ajusta a formatação do código
