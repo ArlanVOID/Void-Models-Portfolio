@@ -68,3 +68,4 @@
 2025-10-25T13:21:00  style: ajusta a formatação do código
 2025-10-28T20:16:00  fix: corrige erro de digitação na página inicial
 2025-10-30T14:23:00  style: ajusta a formatação do código
+2025-10-30T18:52:00  fix: corrige erro de digitação na página inicial
