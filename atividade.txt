@@ -77,3 +77,4 @@
 2025-11-07T18:58:00  test: mudança de elementos
 2025-11-12T11:49:00  chore: atualiza dependências
 2025-11-19T20:20:00  fix: corrige erro de digitação na página inicial
+2025-11-21T11:32:00  docs: atualiza o README
