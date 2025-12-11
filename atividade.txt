@@ -87,3 +87,4 @@
 2025-12-06T20:55:00  style: ajusta a formatação do código
 2025-12-08T11:03:00  feat: adiciona validação nos formulários
 2025-12-10T13:23:00  docs: atualiza o README
+2025-12-11T09:43:00  feat: adiciona validação nos formulários
