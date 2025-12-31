@@ -98,3 +98,4 @@
 2025-12-22T11:10:00  fix: corrige erro de digitação na página inicial
 2025-12-24T12:22:00  chore: atualiza dependências
 2025-12-25T14:06:00  feat: adiciona validação nos formulários
+2025-12-31T13:27:00  test: adiciona testes unitários
