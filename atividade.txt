@@ -100,3 +100,4 @@
 2025-12-25T14:06:00  feat: adiciona validação nos formulários
 2025-12-31T13:27:00  test: adiciona testes unitários
 2026-01-01T15:17:00  feat: adiciona validação nos formulários
+2026-01-01T17:54:00  test: adiciona testes unitários
