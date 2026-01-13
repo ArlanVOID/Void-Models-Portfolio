@@ -105,3 +105,4 @@
 2026-01-07T15:50:00  feat: adiciona validação nos formulários
 2026-01-09T17:39:00  refactor: simplifica funções auxiliares
 2026-01-10T13:09:00  style: ajusta a formatação do código
+2026-01-13T09:09:00  refactor: simplifica funções auxiliares
