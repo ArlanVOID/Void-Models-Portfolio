@@ -110,3 +110,4 @@
 2026-01-15T15:35:00  refactor: simplifica funções auxiliares
 2026-01-19T10:41:00  test: adiciona testes unitários
 2026-01-26T10:36:00  chore: atualiza dependências
+2026-01-26T13:14:00  style: ajusta a formatação do código
