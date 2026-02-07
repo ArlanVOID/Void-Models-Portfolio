@@ -117,3 +117,4 @@
 2026-02-02T09:50:00  refactor: simplifica funções auxiliares
 2026-02-02T13:02:00  fix: corrige erro de digitação na página inicial
 2026-02-05T20:55:00  docs: atualiza o README
+2026-02-07T09:31:00  style: ajusta a formatação do código
