@@ -128,3 +128,4 @@
 2026-02-20T13:53:00  refactor: simplifica funções auxiliares
 2026-02-21T11:45:00  test: adiciona testes unitários
 2026-02-23T10:39:00  fix: corrige erro de digitação na página inicial
+2026-02-24T13:39:00  chore: atualiza dependências
