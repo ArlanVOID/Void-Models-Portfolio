@@ -140,3 +140,4 @@
 2026-03-10T13:18:00  test: adiciona testes unitários
 2026-03-16T17:43:00  test: mudança de elementos
 2026-03-17T09:54:00  docs: atualiza o README
+2026-03-19T09:02:00  fix: corrige erro de digitação na página inicial
