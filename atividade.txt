@@ -146,3 +146,4 @@
 2026-03-20T20:15:00  docs: atualiza o README
 2026-03-21T14:27:00  test: mudança de elementos
 2026-03-21T15:42:00  test: adiciona testes unitários
+2026-03-23T14:25:00  feat: adiciona validação nos formulários
