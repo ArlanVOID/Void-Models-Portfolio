@@ -149,3 +149,4 @@
 2026-03-23T14:25:00  feat: adiciona validação nos formulários
 2026-03-25T10:48:00  test: adiciona testes unitários
 2026-03-26T09:35:00  refactor: simplifica funções auxiliares
+2026-03-28T15:36:00  docs: atualiza o README
