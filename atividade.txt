@@ -152,3 +152,4 @@
 2026-03-28T15:36:00  docs: atualiza o README
 2026-03-30T17:12:00  feat: adiciona validação nos formulários
 2026-04-04T11:37:00  docs: atualiza o README
+2026-04-04T16:39:00  chore: atualiza dependências
