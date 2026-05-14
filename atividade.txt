@@ -174,3 +174,4 @@
 2026-05-11T13:08:00  chore: atualiza dependências
 2026-05-12T16:21:00  feat: adiciona validação nos formulários
 2026-05-13T11:27:00  refactor: simplifica funções auxiliares
+2026-05-14T09:06:00  fix: corrige erro de digitação na página inicial
