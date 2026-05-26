@@ -178,3 +178,4 @@
 2026-05-16T15:14:00  docs: atualiza o README
 2026-05-18T20:33:00  refactor: simplifica funções auxiliares
 2026-05-21T13:24:00  fix: corrige erro de digitação na página inicial
+2026-05-26T14:08:00  test: adiciona testes unitários
