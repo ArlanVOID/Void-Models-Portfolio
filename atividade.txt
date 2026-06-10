@@ -182,3 +182,4 @@
 2026-06-03T09:36:00  feat: adiciona validação nos formulários
 2026-06-06T09:52:00  fix: corrige erro de digitação na página inicial
 2026-06-09T18:03:00  style: ajusta a formatação do código
+2026-06-10T11:26:00  fix: corrige erro de digitação na página inicial
