@@ -191,3 +191,4 @@
 2026-06-20T09:43:00  chore: atualiza dependências
 2026-06-22T11:12:00  refactor: simplifica funções auxiliares
 2026-06-22T17:35:00  test: mudança de elementos
+2026-06-26T10:18:00  fix: corrige erro de digitação na página inicial
