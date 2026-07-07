@@ -192,3 +192,4 @@
 2026-06-22T11:12:00  refactor: simplifica funções auxiliares
 2026-06-22T17:35:00  test: mudança de elementos
 2026-06-26T10:18:00  fix: corrige erro de digitação na página inicial
+2026-07-07T15:44:00  feat: adiciona validação nos formulários
