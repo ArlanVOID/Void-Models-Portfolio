@@ -196,3 +196,4 @@
 2026-07-08T09:14:00  docs: atualiza o README
 2026-07-08T11:52:00  chore: atualiza dependências
 2026-07-13T17:34:00  refactor: simplifica funções auxiliares
+2026-07-14T14:28:00  docs: atualiza o README
