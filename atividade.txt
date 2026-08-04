@@ -207,3 +207,4 @@
 2026-07-30T09:51:00  refactor: simplifica funções auxiliares
 2026-07-31T19:48:00  fix: corrige erro de digitação na página inicial
 2026-08-01T19:47:00  test: mudança de elementos
+2026-08-04T19:11:00  test: adiciona testes unitários
