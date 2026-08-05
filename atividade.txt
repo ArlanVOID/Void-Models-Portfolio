@@ -209,3 +209,4 @@
 2026-08-01T19:47:00  test: mudança de elementos
 2026-08-04T19:11:00  test: adiciona testes unitários
 2026-08-04T19:48:00  chore: atualiza dependências
+2026-08-05T09:50:00  docs: atualiza o README
