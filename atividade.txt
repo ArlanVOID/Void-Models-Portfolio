@@ -219,3 +219,4 @@
 2026-08-18T15:46:00  docs: atualiza o README
 2026-08-19T15:42:00  fix: corrige erro de digitação na página inicial
 2026-08-19T18:27:00  chore: atualiza dependências
+2026-08-21T13:21:00  style: ajusta a formatação do código
