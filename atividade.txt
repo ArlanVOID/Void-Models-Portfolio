@@ -222,3 +222,4 @@
 2026-08-21T13:21:00  style: ajusta a formatação do código
 2026-08-21T14:18:00  refactor: simplifica funções auxiliares
 2026-08-22T20:20:00  chore: atualiza dependências
+2026-08-26T11:53:00  refactor: simplifica funções auxiliares
