@@ -1,0 +1,67 @@
+# Cada item em `reviews` vira um card na área de Reviews.
+# Campos:
+#   client      — nome exibido como "Client: ..."
+#   logo        — arquivo em Reviews/logos (ex: DEVROOM.png)
+#   stars       — quantidade de estrelas (1 a 5). Padrão: 5
+#   color       — cor do card (hex). Tinge o fundo e a borda.
+#   background  — (opcional) fundo hex, se quiser controlar separado da borda
+#   border      — (opcional) borda hex, se quiser controlar separado do fundo
+#   text        — texto do review (use | para várias linhas)
+#
+# `featured_clients` — logos da faixa acima do carrossel (mesma pasta).
+
+featured_clients:
+  - NETHERIX.png
+  - ROLLERITE.png
+  - DEVROOM.png
+  - NYRIS.png
+  - MRK.png
+
+reviews:
+  - client: Client Name
+    logo: MRK.png
+    stars: 5
+    background: "#33004B"
+    border: "#D600FF"
+    text: |
+      Review text here.
+
+  - client: Austin
+    logo: DEVROOM.png
+    stars: 5
+    background: "#3A2C0F"
+    border: "#FFE163"
+    text: |
+      I had an amazing experience with him. His creative was astonishing, and i leved the designs he created. He was easy to work with and helped when things didn’t work. I was extremely pleased with everthing he created. I would hire Void in a heartbeat.
+
+  - client: Glow Wiggy
+    logo: NETHERIX.png
+    stars: 5
+    background: "#210D20"
+    border: "#771C73"
+    text: |
+      Very accommodating, great work and communicated the entire time.
+
+  - client: TWOxFOUR
+    logo: ROLLERITE.png
+    stars: 5
+    background: "#331010"
+    border: "#EE3D2A"
+    text: |
+      Got exactly what I asked for and the model looks amazing!
+
+  - client: Notmatte
+    logo: DEVROOM.png
+    stars: 5
+    background: "#3A2C0F"
+    border: "#FFE163"
+    text: |
+      The service was excellent and the final product met my expectations. The seller was very kind, respected the delivery times, and always asked for confirmation before proceeding, which helped optimize the order perfectly. I'll definitely reach out again if I need more 3D models like this in the future.
+
+  - client: Rapha.dev
+    logo: NYRIS.png
+    stars: 5
+    background: "#0B3A1A"
+    border: "#1EA548"
+    text: |
+      É um grande prazer trabalhar com o Arlan, ele sempre trabalha de forma responsável e criativa com os clientes. Sempre recebeu notas ótimas e fez muitos modelos e menus bonitos
