@@ -18,13 +18,13 @@ featured_clients:
   - MRK.png
 
 reviews:
-  - client: Client Name
+  - client: Dry
     logo: MRK.png
     stars: 5
     background: "#33004B"
     border: "#D600FF"
     text: |
-      Review text here.
+      Excelente profissional! Fez algumas tags e três modelos de moedas para mim, e o resultado ficou simplesmente perfeito! Muito caprichoso, atencioso e entregou um trabalho de ótima qualidade. Super recomendo!
 
   - client: Austin
     logo: DEVROOM.png
