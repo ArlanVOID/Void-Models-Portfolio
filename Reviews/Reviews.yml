@@ -18,22 +18,6 @@ featured_clients:
   - MRK.png
 
 reviews:
-  - client: Dry
-    logo: MRK.png
-    stars: 5
-    background: "#33004B"
-    border: "#D600FF"
-    text: |
-      Excelente profissional! Fez algumas tags e três modelos de moedas para mim, e o resultado ficou simplesmente perfeito! Muito caprichoso, atencioso e entregou um trabalho de ótima qualidade. Super recomendo!
-
-  - client: Austin
-    logo: DEVROOM.png
-    stars: 5
-    background: "#3A2C0F"
-    border: "#FFE163"
-    text: |
-      I had an amazing experience with him. His creative was astonishing, and i leved the designs he created. He was easy to work with and helped when things didn’t work. I was extremely pleased with everthing he created. I would hire Void in a heartbeat.
-
   - client: Glow Wiggy
     logo: NETHERIX.png
     stars: 5
@@ -65,3 +49,20 @@ reviews:
     border: "#1EA548"
     text: |
       É um grande prazer trabalhar com o Arlan, ele sempre trabalha de forma responsável e criativa com os clientes. Sempre recebeu notas ótimas e fez muitos modelos e menus bonitos
+
+  - client: Dry
+    logo: MRK.png
+    stars: 5
+    background: "#33004B"
+    border: "#D600FF"
+    text: |
+      Excelente profissional! Fez algumas tags e três modelos de moedas para mim, e o resultado ficou simplesmente perfeito! Muito caprichoso, atencioso e entregou um trabalho de ótima qualidade. Super recomendo!
+
+
+  - client: Austin
+    logo: DEVROOM.png
+    stars: 5
+    background: "#3A2C0F"
+    border: "#FFE163"
+    text: |
+      I had an amazing experience with him. His creative was astonishing, and i leved the designs he created. He was easy to work with and helped when things didn’t work. I was extremely pleased with everthing he created. I would hire Void in a heartbeat.
