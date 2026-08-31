@@ -7,7 +7,7 @@ const Hero = () => {
     <section
       id="hero"
       className="relative min-h-screen w-full bg-cover bg-center bg-no-repeat flex flex-col justify-between overflow-hidden"
-      style={{ backgroundImage: `url('/assets/Hero Section/2026-08-31_12.19.23.png')` }}
+      style={{ backgroundImage: `url('/assets/Hero Section/2026-08-31_12.18.58.png')` }}
     >
       {/* Dark overlay gradients for text readability & visual depth */}
       <div className="absolute inset-0 bg-gradient-to-b from-black/40 via-transparent to-neutral-950 pointer-events-none" />
