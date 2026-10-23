@@ -247,3 +247,4 @@
 2026-10-14T09:29:00  refactor: simplifica funções auxiliares
 2026-10-15T09:07:00  fix: corrige erro de digitação na página inicial
 2026-10-19T11:10:00  chore: atualiza dependências
+2026-10-23T09:36:00  docs: atualiza o README
