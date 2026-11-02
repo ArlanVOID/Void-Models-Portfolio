@@ -254,3 +254,4 @@
 2026-10-26T16:51:00  refactor: simplifica funções auxiliares
 2026-10-31T14:33:00  test: mudança de elementos
 2026-10-31T20:00:00  chore: atualiza dependências
+2026-11-02T16:21:00  docs: atualiza o README
