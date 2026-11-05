@@ -255,3 +255,4 @@
 2026-10-31T14:33:00  test: mudança de elementos
 2026-10-31T20:00:00  chore: atualiza dependências
 2026-11-02T16:21:00  docs: atualiza o README
+2026-11-05T10:47:00  feat: adiciona validação nos formulários
