@@ -263,3 +263,4 @@
 2026-11-14T18:37:00  fix: corrige erro de digitação na página inicial
 2026-11-17T10:02:00  test: adiciona testes unitários
 2026-11-17T18:38:00  fix: corrige erro de digitação na página inicial
+2026-11-19T20:31:00  refactor: simplifica funções auxiliares
