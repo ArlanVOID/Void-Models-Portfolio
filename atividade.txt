@@ -269,3 +269,4 @@
 2026-11-21T09:29:00  test: mudança de elementos
 2026-11-23T16:25:00  test: adiciona testes unitários
 2026-11-25T19:47:00  style: ajusta a formatação do código
+2026-11-27T19:18:00  fix: corrige erro de digitação na página inicial
